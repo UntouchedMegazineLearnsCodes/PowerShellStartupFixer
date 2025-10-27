@@ -29,7 +29,7 @@ $OfflineCache        = Join-Path $LocalDir "startup-fixer.offline.ps1"
 $TempFile            = Join-Path $env:TEMP "$ScriptName.tmp"
 $LogFile             = Join-Path $env:TEMP "startup-fixer-log.txt"
 $AlertLogFile        = Join-Path $env:TEMP "startup-fixer-alerts.log"
-$UpdateURL           = "https://raw.githubusercontent.com/UntouchedMegazineLearnsCodes/PowerShellStartupFixer/main/startup-fixer.ps1"
+$UpdateURL           = "https://raw.githubusercontent.com/UntouchedMegazineLearnsCodes/PowerShellStartupFixer/refs/heads/main/startup-fixer.ps1"
 $TrustedSHA256       = "C636608C7757B7AD012D959D6FCB8A7691AD2F3AE579BA856751C73D13FE3179"
 $TrustedSHA512       = "<PUT_GITHUB_SCRIPT_SHA512_HERE>"   # <- Replace with GitHub version's SHA512
 $AlertCooldownHours  = 15                    # anti-spam cooldown per alert type
@@ -669,3 +669,4 @@ Write-Host "=====================================================`n"
 Log "Execution finished. Online=$online, DryRun=$DryRun, QueuedAlerts=$($NonCriticalQueue.Count), GitHubUpdateAttempted=$($online -and (Test-Path $TempFile))"
 
 # End of script
+
